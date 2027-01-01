@@ -2,3 +2,8 @@
 4dd7493238d435af421a05708323382d14cf14e9:reports/r3/citation-source-check.json:generic-api-key:38
 4dd7493238d435af421a05708323382d14cf14e9:reports/r3/citation-source-check.json:generic-api-key:52
 4dd7493238d435af421a05708323382d14cf14e9:reports/r3/citation-source-check.json:generic-api-key:87
+
+# Bibliography identifiers cross-checked against the paper and citation report.
+fcf0da8a6cc1773e0b50f974422eced433734893:evidence/integrity_declaration_r4.json:generic-api-key:140
+fcf0da8a6cc1773e0b50f974422eced433734893:evidence/integrity_declaration_r4.json:generic-api-key:152
+fcf0da8a6cc1773e0b50f974422eced433734893:evidence/integrity_declaration_r4.json:generic-api-key:182
